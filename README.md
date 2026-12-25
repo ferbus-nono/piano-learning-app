@@ -1,6 +1,6 @@
 # piano-learning-app
 
-Application web en français pour apprendre le piano pas à pas avec des chants de louange, en accords américains (C, D, E).
+Application web en français pour apprendre le piano pas à pas avec des chants de louange, en accords américains (C, D, E) ou français (Do, Ré, Mi).
 
 - `index.html` contient toute l'application, sans étape de construction.
 - Elle est prévue pour GitHub Pages (branche `main`, dossier racine).
